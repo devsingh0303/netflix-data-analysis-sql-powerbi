@@ -126,8 +126,8 @@ The dashboard includes KPI cards (total titles, average IMDb score, total votes)
 Aspiring Data Analyst | SQL • Excel • Power BI
 
 - 💼 LinkedIn: [linkedin.com/in/deep-dev-b18949387](https://www.linkedin.com/in/deep-dev-b18949387/)
-- 📧 Email: your.email@example.com
-- 💻 GitHub: [github.com/your-username](https://github.com/your-username)
+- 📧 Email: devsing8003@gmail.com
+- 💻 GitHub: (https://github.com/devsingh0303)
 - 📍 Location: Delhi, India
 
 ⭐ If you found this project useful, please star the repo!
